@@ -81,7 +81,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
 arch = "arm64-v8a"
 
 [Instagram_hushgram.patches]
-"github:SysAdminDoc/HushGram" = []
+"github:SysAdminDoc/HushGram" = ["Pure black dark mode"]
 
 [Spotify]
 enabled = true
