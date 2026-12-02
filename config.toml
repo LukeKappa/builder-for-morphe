@@ -73,6 +73,16 @@ patcher-args = "-e 'Theme' -Oamoled=true"
 [Instagram.patches]
 "github:crimera/piko" = []
 
+[Instagram_hushgram]
+enabled = true
+app-name = "Instagram"
+brand = "hushgram"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
+arch = "arm64-v8a"
+
+[Instagram_hushgram.patches]
+"github:SysAdminDoc/HushGram" = []
+
 [Google-Photos]
 enabled = false
 brand = "rushi"
